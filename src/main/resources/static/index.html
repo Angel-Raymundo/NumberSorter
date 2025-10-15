@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulario de Números</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #74ABE2, #5563DE);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    form {
+      background: white;
+      padding: 30px 40px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      width: 320px;
+      text-align: center;
+    }
+
+    h2 {
+      color: #333;
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      text-align: left;
+      font-weight: 600;
+      margin: 10px 0 5px;
+      color: #444;
+    }
+
+    input[type="number"] {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 16px;
+      transition: border-color 0.3s;
+    }
+
+    input[type="number"]:focus {
+      border-color: #5563DE;
+      outline: none;
+    }
+
+    button {
+      margin-top: 20px;
+      width: 100%;
+      padding: 10px;
+      background: #5563DE;
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background: #3849C3;
+    }
+  </style>
+</head>
+<body>
+
+  <form action="http://localhost:8080/endpoint" method="POST">
+    <h2>Enviar Números</h2>
+    
+    <label for="numero1">Número 1:</label>
+    <input type="number" name="numero1" id="numero1" required>
+    
+    <label for="numero2">Número 2:</label>
+    <input type="number" name="numero2" id="numero2" required>
+    
+    <label for="numero3">Número 3:</label>
+    <input type="number" name="numero3" id="numero3" required>
+    
+    <label for="numero4">Número 4:</label>
+    <input type="number" name="numero4" id="numero4" required>
+    
+    <label for="numero5">Número 5:</label>
+    <input type="number" name="numero5" id="numero5" required>
+
+    <button type="submit">Enviar</button>
+  </form>
+
+</body>
+</html>
